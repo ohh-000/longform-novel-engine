@@ -1,0 +1,80 @@
+{
+  "setting": {
+    "start_date": "near future / your chosen era",
+    "perspective": "limited character perspective with controlled worldbuilding",
+    "theme": "choice, cost, relationship pressure, and consequences"
+  },
+  "barrier": {
+    "properties": {
+      "transparency": "Example world rule: a distant phenomenon is visible before it is understood.",
+      "physical": "Rules should create observable consequences, not exposition-only lore.",
+      "signal": "Information is partial, delayed, or distorted.",
+      "adapter_logic": "Replace with your genre-specific selection / access logic."
+    },
+    "contact_point": "the first irreversible location"
+  },
+  "active_realm": {
+    "world_id": "example_realm",
+    "world_name": "Other Realm",
+    "status": "active template world",
+    "world_type": "speculative setting placeholder",
+    "power_level": "unknown",
+    "core_conflict": "the protagonist's local choice exposes a larger system",
+    "current_power_dynamic": {
+      "summary": "no side fully understands the rules",
+      "balance": "unstable",
+      "risk_factor": "human costs are easy to ignore"
+    },
+    "key_threats": [
+      {
+        "name": "misunderstood rule",
+        "level": "social"
+      },
+      {
+        "name": "institutional pressure",
+        "level": "personal"
+      }
+    ]
+  },
+  "competition": {
+    "mechanism": "Replace with your story's core conflict engine.",
+    "note": "Conflict should force choices and costs, not just lore reveals."
+  },
+  "observer": {
+    "nature": "optional meta-system / unknown force",
+    "rule": "only use if it creates character-level consequences",
+    "motive": "unknown"
+  },
+  "time_rules": {
+    "earth_to_alien_ratio": "1:1 unless your story says otherwise"
+  },
+  "worlds": [
+    {
+      "name": "Home World",
+      "status": "active",
+      "type": "ordinary baseline",
+      "features": [
+        "public uncertainty",
+        "relationship pressure"
+      ]
+    },
+    {
+      "name": "Other Realm",
+      "status": "future",
+      "type": "speculative contrast",
+      "features": [
+        "local residents",
+        "institutional consequences"
+      ]
+    }
+  ],
+  "resource_layer_rules": {
+    "summary": "Any victory should create human consequences for residents, not only abstract strategic gains.",
+    "story_rule": "Show consequences through food, medicine, names, access, work, travel, law, or family life."
+  },
+  "spaceship": {
+    "origin": "template crossing vehicle / sealed capsule placeholder",
+    "capacity": "small team",
+    "note": "Rename this to match your genre; included to exercise engine world-rule formatting."
+  }
+}

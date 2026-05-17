@@ -1,0 +1,55 @@
+{
+  "open_loops": [
+    {
+      "id": "ch087-loop-8985",
+      "question": "无法生成。本章无实际内容，无法建立对下一章的期待。",
+      "source_chapter": 87,
+      "urgency": 7,
+      "status": "open"
+    }
+  ],
+  "recent_payoffs": [
+    {
+      "chapter": 87,
+      "moment": "由于正文缺失，本章未兑现任何情节、情绪或信息。"
+    }
+  ],
+  "reader_risks": [
+    {
+      "chapter": 1,
+      "risk": "Too much lore before a human problem will make the chapter feel abstract."
+    },
+    {
+      "chapter": 1,
+      "risk": "A perfect protagonist reduces tension; preserve a mistake, blind spot, or social cost."
+    },
+    {
+      "chapter": 87,
+      "risk": "整章内容缺失，正文为无效占位符，从第一行开始就无法阅读。"
+    },
+    {
+      "chapter": 87,
+      "risk": "由于正文缺失，无法识别可跳读段。"
+    },
+    {
+      "chapter": 87,
+      "risk": "由于正文缺失，无法识别造成门槛的术语。"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "template-q-001",
+      "question": "What concrete contradiction will force the protagonist to choose instead of observe?",
+      "source_chapter": 0,
+      "urgency": 7,
+      "status": "open"
+    }
+  ],
+  "expected_payoffs": [
+    {
+      "chapter": 1,
+      "moment": "The opening contradiction should produce a visible cost or relationship consequence."
+    }
+  ],
+  "chapter_promises": []
+}

@@ -1,0 +1,23 @@
+{
+  "current_chapter": 0,
+  "global_synopsis": "Template project. Replace this with your story's rolling synopsis.",
+  "story_clock": {
+    "current_day": "D0",
+    "date_label": "opening day",
+    "elapsed_days_since_inciting_incident": 0,
+    "phase": "setup",
+    "last_time_jump": "none",
+    "public_reaction": "not established",
+    "institutional_reaction": "not established",
+    "next_phase_gate": "first irreversible choice"
+  },
+  "recent_chapters": [],
+  "foreshadowing": [
+    {
+      "id": "F-001",
+      "status": "open",
+      "content": "A small contradiction appears in the opening scene.",
+      "payoff_hint": "Later reveal should change how the reader interprets an early choice."
+    }
+  ]
+}

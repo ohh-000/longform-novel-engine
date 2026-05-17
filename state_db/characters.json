@@ -1,0 +1,47 @@
+{
+  "characters": {
+    "protagonist": {
+      "id": "protagonist",
+      "name": "Protagonist",
+      "faction": "Home World",
+      "role": "主角",
+      "age": 28,
+      "education": "practical field background; adapt for your genre",
+      "personality": "practical, flawed, emotionally guarded, capable of agency under pressure",
+      "current_status": {
+        "health": "tired but functional",
+        "location": "opening location",
+        "mood": "uncertain, defensive, still choosing",
+        "equipment": [
+          "phone",
+          "notebook",
+          "work tools"
+        ]
+      },
+      "active_goals": [
+        "survive the current concrete problem",
+        "protect one relationship anchor",
+        "understand the larger mystery without surrendering agency"
+      ],
+      "relationships": {
+        "mentor": {
+          "type": "uneasy trust",
+          "status": "not yet earned"
+        },
+        "family": {
+          "type": "care mixed with misunderstanding",
+          "status": "emotionally important"
+        }
+      },
+      "hidden_secrets": [
+        "Template-only example: replace with your own long-term spoiler that Writer should not see unless appropriate."
+      ],
+      "skills": {
+        "field work": "competent",
+        "analysis": "developing"
+      },
+      "last_appeared": "template opening",
+      "arc_stage": "ordinary pressure before irreversible choice"
+    }
+  }
+}
